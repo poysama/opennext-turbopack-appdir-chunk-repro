@@ -1,0 +1,21 @@
+{
+  "name": "opennext-turbopack-appdir-chunk-repro",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "build:webpack": "next build --webpack",
+    "opennext": "npx --yes @opennextjs/aws@3.9.14 build",
+    "check": "node check-chunks.mjs"
+  },
+  "dependencies": {
+    "next": "16.2.6",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "25.9.1",
+    "@types/react": "19.2.15",
+    "typescript": "6.0.3"
+  }
+}
